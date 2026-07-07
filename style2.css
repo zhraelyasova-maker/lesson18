@@ -1,0 +1,44 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    height: 500px;
+    width: 1290px;
+    background-image: url(./sekiler/Rectangle\ 24.png);
+}
+.logo{
+    position: relative;
+    top: 200px;
+    margin-left: 100px;
+}
+.ana{
+    position: relative;
+    top: 200px;
+    left: 200px;
+    color: white;
+}
+.ana p{
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.pp{
+    margin-bottom: 10px;
+}
+.lorem{
+    color: white;
+    position: relative;
+    top: 200px;
+    left: 350px;
+}
+.sekil{
+    position: relative;
+    left: -540px;
+    top: 360px;
+}
+.sekil img{
+    width: 1290px;
+    height: 300px;
+}
